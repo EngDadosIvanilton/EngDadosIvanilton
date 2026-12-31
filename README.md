@@ -10,10 +10,10 @@ SQL · Python · Power BI · ETL · Zabbix · Grafana
 
 ## Projetos
 
-- **[Previsão de vendas de veículos novos](https://github.com/IvaniltonBastos/Portifolio/tree/main/Proj_ML_previsao_vendas_veiculosnovos):** web scraping, análise exploratória e ARIMA. Os ajustes reduziram o RMSE de 183.507 para 131.783.
-- **[Rotatividade de funcionários (RH)](https://github.com/IvaniltonBastos/Portifolio/tree/main/Proj_ML_Departamento_RH)**
-- **[Churn Vivo](https://github.com/IvaniltonBastos/Portifolio/tree/main/Proj_ML_Churn_vivo)**
-- **[Segmentação de clientes de marketing (clustering)](https://github.com/IvaniltonBastos/Portifolio/tree/main/proj_ML_Marketing_Clustering)**
+- **[Previsão de vendas de veículos novos](https://github.com/EngDadosIvanilton/portfolio-dados/tree/main/previsao-vendas-veiculos):** web scraping e SARIMA. Erro médio de 5,4%, contra 8,1% de repetir o ano anterior.
+- **[Rotatividade de funcionários (RH)](https://github.com/EngDadosIvanilton/portfolio-dados/tree/main/rotatividade-rh):** classificação que encontra 63% das saídas e mostra o peso da hora extra.
+- **[Churn em telecom](https://github.com/EngDadosIvanilton/portfolio-dados/tree/main/churn-telecom):** os 20% de clientes de maior risco concentram 54,5% dos cancelamentos.
+- **[Segmentação de clientes de cartão](https://github.com/EngDadosIvanilton/portfolio-dados/tree/main/segmentacao-cartao):** K-means com 6 perfis de uso e ações sugeridas para cada um.
 
 ## Contato
 
